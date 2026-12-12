@@ -2,6 +2,11 @@
 <html>
 <head>
     <title>My Web</title>
+    <style>
+        table, th, td {
+            border: 1px solid gray;
+        }
+    </style>
 </head>
 <body>
     <h1>Headings</h1>
@@ -55,29 +60,43 @@
         <li>Element 5</li>
         <li>
             <ol>
-                <li style="list-style-type: lower-alpha;">Sub-element 1</li>
-                <li style="list-style-type: lower-alpha;">Sub-element 2</li>
-                <li style="list-style-type: lower-alpha;">Sub-element 3</li>
+                <li style="list-style-type: lower-roman;">Sub-element 1</li>
+                <li style="list-style-type: lower-roman;">Sub-element 2</li>
+                <li style="list-style-type: lower-roman;">Sub-element 3</li>
             </ol>
         </li>
     </ol>
 
-
+    <h2>Tables</h2>
+    <!-- Tables -->
+     <table style="width: 500px;">
+        <thead>
+        <tr>
+            <th>Products</th>
+            <th>Price</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+            <td>Fan</td>
+            <td>Free</td>
+        </tr>
+        <tr>
+            <td>Television</td>
+            <td>999$</td>
+        </tr>
+        <tr>
+            <td>Refrigerator</td>
+            <td>5000$</td>
+        </tr>
+        </tbody>
+        <tfoot>
+            <td>Total:</td>
+            <td>5999$</td>
+        </tfoot>
+     </table>
 </body>
 </html>
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
